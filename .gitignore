@@ -1,0 +1,21 @@
+# Dépendances et fichiers générés
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Secrets (.env.example reste versionné)
+.env
+.env.*
+!.env.example
+
+# Skills NestJS, réinstallables avec : npx @nestjs/skills add --agent all
+# Les skills écrits pour ce projet restent versionnés
+.agents/skills/nestjs/
+.agents/skills/nestjs-*/
+.claude/skills/nestjs/
+.claude/skills/nestjs-*/
+
+# Réglages Claude Code personnels
+.claude/settings.local.json
